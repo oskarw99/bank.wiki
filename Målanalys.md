@@ -1,5 +1,3 @@
-# Målanalys #
-
 ### Företag ###
 
 En kort beskrivning av företaget
