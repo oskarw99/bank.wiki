@@ -6,6 +6,8 @@ En kort beskrivning av företaget
 
 En kort beskrivning av de målgrupper ni identifierat och deras mål
 
+Målgrupp: < 18 år
+
 ### Företagets mål ###
 
 En kort beskrivning av företagets mål
