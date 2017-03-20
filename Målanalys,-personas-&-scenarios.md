@@ -1,3 +1,5 @@
+# Målanalys #
+
 ### Företag ###
 
 Detta företag har en bank och de vill ha sätt för användare att använda banken.
@@ -18,3 +20,5 @@ Företagets mål är att få användarna att låna så mycket pengar som möjlig
 ### Eventuella konflikter mellan målen ###
 
 Målgruppens mål är att få mycket pengar och företagets mål är att i slutändan ta pengar från målgruppen.
+
+# Personas #
