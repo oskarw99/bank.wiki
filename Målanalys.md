@@ -1,29 +1,20 @@
 ### Företag ###
 
-En kort beskrivning av företaget
+Detta företag har en bank och de vill ha sätt för användare att använda banken.
 
 ### Målgrupper och deras mål ###
 
-En kort beskrivning av de målgrupper ni identifierat och deras mål
-
-Målgrupp: < 18 år
+Målgruppen som företaget riktar in sig på är ungdomar, folk som är < 18 år gamla. Deras mål kommer att vara att använda bankens primära funktioner, vilka är
+* Att kunna låna pengar
+* Att kolla sitt saldo
+* Att kunna spara pengar
 
 ### Företagets mål ###
 
 En kort beskrivning av företagets mål
 
+Företagets mål är att få användarna att låna så mycket pengar som möjligt så att de samlar på sig avgifter.
+
 ### Eventuella konflikter mellan målen ###
 
-Beskriv vad ni hittar för konflikter mellan företagets och målgruppernas mål, och ge förslag på
-
-hur ni kan undvika eller minska desssa.
-
-### Lärdomar & reflektioner ###
-
-Vad har ni lärt er av uppgiften? (inte nödvändigtvis kopplat till gränssnittsdesign). Finns det
-
-något ni skulle göra annorlunda nästa gång?
-
-### Utvecklingsområden ###
-
-Finns det något ni vill lära er mer om?
+Målgruppens mål är att få mycket pengar och företagets mål är att i slutändan ta pengar från målgruppen.
