@@ -24,7 +24,6 @@ Målgruppens mål är att få mycket pengar och företagets mål är att i slut�
 # Personas
 
 ## Johan
-![Johan](https://s-media-cache-ak0.pinimg.com/736x/ce/ab/02/ceab0274c0686895b8c92f16aeacfd86.jpg)
 Johan är 17 år gammal och hans studiebidrag tar ofta slut. I slutet av månaden så känner han ofta att han skulle vilja ha mer pengar.
 
 
