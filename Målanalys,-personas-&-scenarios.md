@@ -22,4 +22,9 @@ Företagets mål är att få användarna att låna så mycket pengar som möjlig
 Målgruppens mål är att få mycket pengar och företagets mål är att i slutändan ta pengar från målgruppen.
 
 # Personas #
+
+## Johan ##
+
+
+
 # Scenarios #
