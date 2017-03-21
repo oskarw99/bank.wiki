@@ -1,30 +1,30 @@
-# Målanalys #
+# Målanalys
 
-### Företag ###
+### Företag
 
 Detta företag har en bank och de vill ha sätt för användare att använda banken.
 
-### Målgrupper och deras mål ###
+### Målgrupper och deras mål
 
 Målgruppen som företaget riktar in sig på är ungdomar, folk som är < 18 år gamla. Deras mål kommer att vara att använda bankens primära funktioner, vilka är
 * Att kunna låna pengar
 * Att kolla sitt saldo
 * Att kunna spara pengar
 
-### Företagets mål ###
+### Företagets mål
 
 En kort beskrivning av företagets mål
 
 Företagets mål är att få användarna att låna så mycket pengar som möjligt så att de samlar på sig avgifter.
 
-### Eventuella konflikter mellan målen ###
+### Eventuella konflikter mellan målen
 
 Målgruppens mål är att få mycket pengar och företagets mål är att i slutändan ta pengar från målgruppen.
 
-# Personas #
+# Personas
 
-## Johan ##
+## Johan
+Johan är 17 år gammal och hans studiebidrag tar ofta slut. I slutet av månaden så känner han ofta att han skulle vilja ha mer pengar.
 
 
-
-# Scenarios #
+# Scenarios
