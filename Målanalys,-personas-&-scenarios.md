@@ -31,6 +31,6 @@ Johan är 17 år gammal och bor hemma hos sina föräldrar. Han går i skolan oc
 ## Tilde
 ![Tilde](https://randomuser.me/api/portraits/women/84.jpg)
 
-
+Tilde är 12 år gammal och bor hemma hos sina föräldrar. Hennes inkomst är 50kr i veckopeng. Hon tar slut på de pengarna för fort enligt hennes föräldrar och de vill att hon ska ha ett hjälpmedel för att kunna hålla mera koll på sina utgifter.
 
 # Scenarios
