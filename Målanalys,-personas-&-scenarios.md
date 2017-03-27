@@ -26,7 +26,11 @@ Målgruppens mål är att få mycket pengar och företagets mål är att i slut�
 ## Johan
 ![Johan](https://randomuser.me/api/portraits/men/42.jpg)
 
-Johan är 17 år gammal och hans studiebidrag tar ofta slut. I slutet av månaden så känner han ofta att han skulle vilja ha mer pengar.
+Johan är 17 år gammal och bor hemma hos sina föräldrar. Han går i skolan och hans enda inkomst är sitt studiebidrag på 1000kr/månad. Hans största utgifter är mat och kläder och hans studiebidrag tar ofta slut. I slutet av månaden så känner han ofta att han skulle vilja ha mer pengar.
+
+## Tilde
+![Tilde](https://randomuser.me/api/portraits/women/84.jpg)
+
 
 
 # Scenarios
