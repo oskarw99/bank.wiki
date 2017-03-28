@@ -8,7 +8,7 @@ Detta företag har en bank och de vill ha sätt för användare att använda ban
 
 Målgruppen som företaget riktar in sig på är ungdomar, folk som är < 18 år gamla. Deras mål kommer att vara att använda bankens primära funktioner, vilka är
 * Att kunna låna pengar
-* Att kolla sitt saldo
+* Att hålla koll på sina utgifter
 
 ### Företagets mål
 
