@@ -37,4 +37,7 @@ Tilde är 12 år gammal och bor hemma hos sina föräldrar. Hennes inkomst är 2
 ## Johan
 
 ### Scenario #1
-jajajajaja
+Det är slutet av månaden och Johan har slut på pengar. Hans vänner vill gå ut och äta pizza till lunch och Johan vill följa med. Johan går in på BraBank-appen, skriver 100kr i fältet och klickar på Låna-knappen. Nu har Johan råd med sin pizza.
+
+## Tilde
+### Scenario #1
