@@ -12,13 +12,11 @@ Målgruppen som företaget riktar in sig på är ungdomar, folk som är < 18 år
 
 ### Företagets mål
 
-En kort beskrivning av företagets mål
-
 Företagets mål är att få användarna att låna så mycket pengar som möjligt så att de samlar på sig avgifter.
 
 ### Eventuella konflikter mellan målen
 
-Målgruppens mål är att få mycket pengar och företagets mål är att i slutändan ta pengar från målgruppen.
+Företaget vill ta pengar från Målgruppen i form av avgifter medans målgruppen mest vill ha koll på sina utgifter. Detta skapar en konflikt mellan dessa två funktionerna. Eftersom att det bara är två stora funktioner så tror jag att jag kan göra båda ganska stora och iögonfallande.
 
 # Personas
 
@@ -41,3 +39,4 @@ Det är slutet av månaden och Johan har slut på pengar. Hans vänner vill gå 
 
 ## Tilde
 ### Scenario #1
+Tilde gick in i en affär och ville köpa en chokladkaka. När hon skulle betala så fick hon meddelandet "medges ej" eftersom att hon inte hade några pengar på kontot. Hon gick in på appen och kollade sina senaste utgifter, där hon fick en bra överblick av vad hon hade spenderat sina pengar på. Genom detta så lärde hon sig om när hon skulle undvika att köpa saker.
