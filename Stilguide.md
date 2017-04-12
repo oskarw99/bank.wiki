@@ -13,3 +13,7 @@ Typsnittet som används är Ubuntu.
 - Underrubruk: Light 24p
 - Rubrik tabell: Megium 16p
 - Innehåll tabell: Regular 16p
+- Knappar: Medium 20p
+
+## Knappar
+Knappar ska ha den gröna accentfärgen med rundade kanter med radien 5px. Knappen samt texten på knappen ska ha en drop shadow. Texten ska vara vit.
