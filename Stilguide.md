@@ -10,7 +10,7 @@ Två accentfärger finns också:
 ## Typsnitt
 Typsnittet som används är Ubuntu.
 
-**Rubrik:** Light 30p  
-**Underrubruk:** Light 24p  
-**Rubrik tabell:** Megium 16p  
-**Innehåll tabell:** Regular 16p  
+* Rubrik: Light 30p
+* Underrubruk: Light 24p
+* Rubrik tabell: Megium 16p
+* Innehåll tabell: Regular 16p
